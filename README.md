@@ -1,12 +1,12 @@
 ## Hi there 👋
 
-[![Years Badge](https://badges.strrl.dev/years/${user})](https://badges.strrl.dev)
-[![Public Repos Badge](https://badges.strrl.dev/repos/${user})](https://badges.strrl.dev)
+[![Years Badge](https://badges.strrl.dev/years/Robin-Phadungkwan)](https://badges.strrl.dev)
+[![Public Repos Badge](https://badges.strrl.dev/repos/Robin-Phadungkwan)](https://badges.strrl.dev)
 
 
 Projects
 -----------
-- [Personal website](https://blybe.dev)
+- [Personal website](https://robin-phadungkwan.github.io/)
 Languages
 -----------
 [![Python](    https://img.shields.io/badge/-Python-333333?style=for-the-badge&logo=python&logoColor=white&labelColor=3776FB     )](https://www.python.org/)
